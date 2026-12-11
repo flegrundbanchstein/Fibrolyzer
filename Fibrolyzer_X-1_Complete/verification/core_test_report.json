@@ -1,0 +1,13 @@
+{
+  "assets": 5,
+  "bands": 7,
+  "checks": 454,
+  "passed": true,
+  "rotation_order": "XYZ local rotations, then parent composition; TG numerical parity not independently established",
+  "traversal_seconds": [
+    12,
+    8,
+    6,
+    16
+  ]
+}

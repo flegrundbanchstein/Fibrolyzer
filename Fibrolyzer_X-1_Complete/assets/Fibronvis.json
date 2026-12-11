@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "title": "Untitled experiment",
+  "t": 12.4495427807487,
+  "tMax": 12.687,
+  "offsetT": 0,
+  "offsetUpper": 0,
+  "upperStep": 0.1,
+  "step": 0.1,
+  "speed": 1,
+  "params": [
+    {
+      "name": "R",
+      "value": 8,
+      "min": 0.25,
+      "max": 8,
+      "step": 0.05
+    },
+    {
+      "name": "w",
+      "value": 1,
+      "min": 0,
+      "max": 4,
+      "step": 0.05
+    },
+    {
+      "name": "k",
+      "value": 0.6,
+      "min": -3,
+      "max": 3,
+      "step": 0.05
+    }
+  ],
+  "points": [
+    {
+      "id": "pmwtefxkl3iuvu",
+      "radiusParam": "R1",
+      "name": "Anchor 1",
+      "color": "#08e222",
+      "visible": true,
+      "axes": true,
+      "frame": "pmwtejfnd2wq5d",
+      "x": "4*(R*sqrt(3))*cos(t)",
+      "y": "-4*(R*sqrt(3))*sin(t)",
+      "z": "0",
+      "rx": "0",
+      "ry": "0",
+      "rz": "0",
+      "trail": true,
+      "pathMode": "full",
+      "connect": "",
+      "axisSize": 1.1
+    },
+    {
+      "id": "pmwtejfnd2wq5d",
+      "name": "World Ref",
+      "color": "#4506cb",
+      "visible": false,
+      "axes": true,
+      "frame": "",
+      "x": "(16*sqrt(3))*cos(t)",
+      "y": "-(16*sqrt(3)/2)*sin(t)",
+      "z": "0",
+      "rx": "0",
+      "ry": "3*t/2",
+      "rz": "0",
+      "trail": false,
+      "pathMode": "full",
+      "connect": "",
+      "axisSize": 1.1
+    }
+  ],
+  "selected": "pmwtefxkl3iuvu",
+  "compare": "pmwtejfnd2wq5d",
+  "showWorld": true,
+  "windowStart": 0,
+  "samples": 2880,
+  "join": true,
+  "dualVersion": 1,
+  "camera": {
+    "yaw": 143.60499999999166,
+    "pitch": 0.4219999999999936,
+    "distance": 269.2747607000263,
+    "target": [
+      0.21518646338696887,
+      0.2741572966907826,
+      -0.7723514452220649
+    ],
+    "ortho": false
+  }
+}

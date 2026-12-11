@@ -1,0 +1,93 @@
+{
+  "2": {
+    "arc_fractions": [
+      0.0,
+      0.5
+    ],
+    "equal_arc_baseline": {
+      "close_encounter_fraction": 0.0,
+      "mean_directional_bunching": 0.18939601665910785,
+      "nearest_distance_median_in_orbit_rms_units": 1.8846448863766068,
+      "nearest_distance_p10_in_orbit_rms_units": 1.443563633140046,
+      "pair_energy": -0.27454066011191397
+    },
+    "layout": "regular",
+    "selected": {
+      "close_encounter_fraction": 0.0,
+      "mean_directional_bunching": 0.18939601665910785,
+      "nearest_distance_median_in_orbit_rms_units": 1.8846448863766068,
+      "nearest_distance_p10_in_orbit_rms_units": 1.443563633140046,
+      "pair_energy": -0.27454066011191397
+    }
+  },
+  "3": {
+    "arc_fractions": [
+      0.0,
+      0.556640625,
+      0.7783203125
+    ],
+    "equal_arc_baseline": {
+      "close_encounter_fraction": 0.8154296875,
+      "mean_directional_bunching": 0.9638219480311201,
+      "nearest_distance_median_in_orbit_rms_units": 0.20192186215538752,
+      "nearest_distance_p10_in_orbit_rms_units": 0.16272702201300257,
+      "pair_energy": 15.498757779776033
+    },
+    "layout": "asymmetric",
+    "selected": {
+      "close_encounter_fraction": 0.0,
+      "mean_directional_bunching": 0.16996218926653753,
+      "nearest_distance_median_in_orbit_rms_units": 1.2626547771084213,
+      "nearest_distance_p10_in_orbit_rms_units": 0.8864079515150309,
+      "pair_energy": 0.40553844802783656
+    }
+  },
+  "4": {
+    "arc_fractions": [
+      0.0,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "equal_arc_baseline": {
+      "close_encounter_fraction": 0.0,
+      "mean_directional_bunching": 0.1683555922215411,
+      "nearest_distance_median_in_orbit_rms_units": 0.9290191662310804,
+      "nearest_distance_p10_in_orbit_rms_units": 0.61832207463228,
+      "pair_energy": 2.0422442235183
+    },
+    "layout": "regular",
+    "selected": {
+      "close_encounter_fraction": 0.0,
+      "mean_directional_bunching": 0.1683555922215411,
+      "nearest_distance_median_in_orbit_rms_units": 0.9290191662310804,
+      "nearest_distance_p10_in_orbit_rms_units": 0.61832207463228,
+      "pair_energy": 2.0422442235183
+    }
+  },
+  "5": {
+    "arc_fractions": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "equal_arc_baseline": {
+      "close_encounter_fraction": 0.0,
+      "mean_directional_bunching": 0.06584203747665128,
+      "nearest_distance_median_in_orbit_rms_units": 0.6169891225831037,
+      "nearest_distance_p10_in_orbit_rms_units": 0.4995855328912309,
+      "pair_energy": 5.136887052890113
+    },
+    "layout": "regular",
+    "selected": {
+      "close_encounter_fraction": 0.0,
+      "mean_directional_bunching": 0.06584203747665128,
+      "nearest_distance_median_in_orbit_rms_units": 0.6169891225831037,
+      "nearest_distance_p10_in_orbit_rms_units": 0.4995855328912309,
+      "pair_energy": 5.136887052890113
+    }
+  },
+  "method": "Deterministic search over fixed asymmetric arc offsets. Pair energy penalizes projected close encounters, same-side angular bunching and simultaneous solar-center proximity over a full shared revolution. Author geometry and relative motion remain unchanged."
+}

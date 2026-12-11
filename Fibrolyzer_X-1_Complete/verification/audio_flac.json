@@ -1,0 +1,31 @@
+{
+  "band_peaks": [
+    0.0002959500707220286,
+    0.022304896265268326,
+    0.06891686469316483,
+    0.18483692407608032,
+    0.12029953300952911,
+    0.029028993099927902,
+    0.008388095535337925
+  ],
+  "complex_phase_features": true,
+  "decoded_frames": 1691342,
+  "duration_seconds": 35.236291666666666,
+  "file": "decoder_fixture.flac",
+  "global_visual_reference": 0.1986996978521347,
+  "load_seconds": 0.1968219,
+  "passed": true,
+  "pause_history_stable": true,
+  "phase_coherence": [
+    0.9522448778152466,
+    0.9271745681762695,
+    0.9681429862976074,
+    0.9634109139442444,
+    0.9638998508453369,
+    0.9723762273788452,
+    0.9720458388328552
+  ],
+  "resume_clock_advances": true,
+  "seek_history_valid": true,
+  "signed_bands": 7
+}

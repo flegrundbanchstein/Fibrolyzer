@@ -1,0 +1,23 @@
+[
+  {
+    "file": "Fibrolyzer_X-1_Windows_x64_Complete.zip",
+    "crc_valid": true,
+    "entries": 25,
+    "retired_name_matches": 0
+  },
+  {
+    "file": "Fibrolyzer_X-1_Source_Complete.zip",
+    "crc_valid": true,
+    "entries": 72,
+    "retired_name_matches": 0
+  },
+  {
+    "executable_matches": true,
+    "executable_sha256": "e9126c8c03b72761e7dc0515357006d73c099bbad53c129aae5d8759e4d5d55e",
+    "all_five_authored_jsons_match": true,
+    "lprog_asset_content_unchanged": true,
+    "core_checks": 454,
+    "retired_name_matches": 0,
+    "scanned_file_names_and_all_archive_payloads": true
+  }
+]

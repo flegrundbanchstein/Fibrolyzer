@@ -1,0 +1,11 @@
+{
+  "empty_interior_included": true,
+  "interior_hit_resolves_to_visualizer": true,
+  "native_region_created": true,
+  "outer_point_excluded": true,
+  "outside_hit_resolves_to_other_window": true,
+  "planet_count": 2,
+  "selected_focus_waveforms_retained": true,
+  "solar_waveforms_retained": true,
+  "visualizer_foreground": true
+}

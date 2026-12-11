@@ -1,0 +1,31 @@
+{
+  "band_peaks": [
+    0.09433870762586594,
+    0.12221451848745346,
+    0.09187673032283783,
+    0.12110848724842072,
+    0.11307517439126968,
+    0.10275144875049591,
+    0.11571810394525528
+  ],
+  "complex_phase_features": true,
+  "decoded_frames": 1730304,
+  "duration_seconds": 36.048,
+  "file": "seven_band_fixture.mp3",
+  "global_visual_reference": 0.1313806176185608,
+  "load_seconds": 0.1695382,
+  "passed": true,
+  "pause_history_stable": true,
+  "phase_coherence": [
+    0.9726250767707825,
+    0.966445803642273,
+    0.9981762766838074,
+    0.9997507333755493,
+    0.9995735287666321,
+    0.9992246031761169,
+    0.9978686571121216
+  ],
+  "resume_clock_advances": true,
+  "seek_history_valid": true,
+  "signed_bands": 7
+}

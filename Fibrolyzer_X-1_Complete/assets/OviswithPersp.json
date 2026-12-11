@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "title": "Untitled experiment",
+  "t": 21.9911485751286,
+  "tMax": 37.69911184307752,
+  "offsetT": -4.178200896376438e-9,
+  "offsetUpper": 0,
+  "upperStep": 0.1,
+  "step": 0.1,
+  "speed": 1,
+  "params": [
+    {
+      "name": "w",
+      "value": 1,
+      "min": 0,
+      "max": 4,
+      "step": 0.05
+    },
+    {
+      "name": "R1",
+      "value": 60,
+      "min": 0.001,
+      "max": 100,
+      "step": 0.01
+    }
+  ],
+  "points": [
+    {
+      "id": "pmxgt8rm12jukn",
+      "radiusParam": "R1",
+      "name": "OLine A (Sun Point)",
+      "color": "#c7b1f7",
+      "visible": true,
+      "axes": true,
+      "frame": "",
+      "x": "0",
+      "y": "0",
+      "z": "0",
+      "rx": "t/2",
+      "ry": "t/2",
+      "rz": "t/2",
+      "trail": false,
+      "pathMode": "full",
+      "connect": "",
+      "axisSize": 1.1
+    },
+    {
+      "id": "pmxgt8rm15rez8",
+      "name": "Oline (Apex \"t\")",
+      "color": "#83e2d4",
+      "visible": true,
+      "axes": false,
+      "frame": "pmxgt8rm12jukn",
+      "x": "R1*2/sqrt(3)*cos(t*2)",
+      "y": "R1*3/sqrt(3)*-sin(t*2)",
+      "z": "-R1*2/sqrt(3)*cos(t*2)",
+      "rx": "0",
+      "ry": "0",
+      "rz": "0",
+      "trail": true,
+      "pathMode": "full",
+      "connect": "",
+      "axisSize": 1.1
+    }
+  ],
+  "selected": "pmxgt8rm12jukn",
+  "compare": null,
+  "showWorld": true,
+  "windowStart": 0,
+  "samples": 1440,
+  "join": true,
+  "dualVersion": 1,
+  "camera": {
+    "yaw": -9.463999999999922,
+    "pitch": 0.5199999999999989,
+    "distance": 306.6577403981423,
+    "target": [
+      -10.759064146746232,
+      -10.545453027185413,
+      -20.744494567122366
+    ],
+    "ortho": false
+  }
+}

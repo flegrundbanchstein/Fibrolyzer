@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "title": "Untitled experiment",
+  "t": 0,
+  "tMax": 37.69911184307752,
+  "offsetT": 0,
+  "offsetUpper": 0,
+  "upperStep": 0.1,
+  "step": 0.1,
+  "speed": 1,
+  "params": [
+    {
+      "name": "R",
+      "value": 2,
+      "min": 0.25,
+      "max": 8,
+      "step": 0.05
+    },
+    {
+      "name": "w",
+      "value": 1,
+      "min": 1,
+      "max": 10,
+      "step": 0.05
+    },
+    {
+      "name": "k",
+      "value": 1,
+      "min": 1,
+      "max": 12.5,
+      "step": 0.25
+    },
+    {
+      "name": "R1",
+      "value": 3,
+      "min": 0.001,
+      "max": 8,
+      "step": 0.01
+    }
+  ],
+  "points": [
+    {
+      "id": "pmwh7mxzm3nxl4",
+      "radiusParam": "R1",
+      "name": "SunB",
+      "color": "#9a99e5",
+      "visible": false,
+      "axes": true,
+      "frame": "",
+      "x": "0",
+      "y": "0",
+      "z": "0",
+      "rx": "1/2*t",
+      "ry": "3*t/2",
+      "rz": "2*t/3",
+      "trail": false,
+      "pathMode": "full",
+      "connect": "",
+      "axisSize": 1.1
+    },
+    {
+      "id": "pmwh7mxzm2tcpj",
+      "name": "B1",
+      "color": "#d3660d",
+      "visible": true,
+      "axes": false,
+      "frame": "pmwh7mxzm3nxl4",
+      "x": "w*(R1*sqrt(3))*-sin(k*sqrt(3)/2)*cos(t/2)",
+      "y": "w*(-R1*sqrt(3))*cos(k*sqrt(3)/2)*sin(t/2)",
+      "z": "w*(R1*sqrt(3)/2)*-sin(k*sqrt(3)/2)*cos(t/2)",
+      "rx": "0",
+      "ry": "0",
+      "rz": "0",
+      "trail": true,
+      "pathMode": "full",
+      "connect": "",
+      "axisSize": 1.1
+    },
+    {
+      "id": "pmwh7tu611vmzs",
+      "name": "B1 Contra",
+      "color": "#cacd23",
+      "visible": true,
+      "axes": false,
+      "frame": "pmwh7mxzm3nxl4",
+      "x": "w*(-R1*sqrt(3))*cos(k*sqrt(3)/2)*sin(t/2)",
+      "y": "w*(R1*sqrt(3))*-sin(k*sqrt(3)/2)*cos(t/2)",
+      "z": "w*(-R1*sqrt(3)/2)*cos(k*sqrt(3)/2)*sin(t/2)",
+      "rx": "0",
+      "ry": "0",
+      "rz": "0",
+      "trail": true,
+      "pathMode": "full",
+      "connect": "",
+      "axisSize": 1.1
+    }
+  ],
+  "selected": "pmwh7mxzm2tcpj",
+  "compare": "pmwh7mxzm3nxl4",
+  "showWorld": true,
+  "windowStart": 0,
+  "samples": 720,
+  "join": true,
+  "dualVersion": 1,
+  "camera": {
+    "yaw": 14.217000000000251,
+    "pitch": 0.07200000000000048,
+    "distance": 33.6405529939774,
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "ortho": false
+  }
+}

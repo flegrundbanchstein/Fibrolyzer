@@ -1,0 +1,30 @@
+{
+  "native_region_assertions": {
+    "empty_interior_included": true,
+    "interior_hit_resolves_to_visualizer": true,
+    "native_region_created": true,
+    "outer_point_excluded": true,
+    "outside_hit_resolves_to_other_window": true,
+    "planet_count": 2,
+    "selected_focus_waveforms_retained": true,
+    "solar_waveforms_retained": true,
+    "visualizer_foreground": true
+  },
+  "observed_cursor_leave_delay_seconds": 17.011331200000072,
+  "physical_cross_process_click_claimed": false,
+  "latest_review": "U4",
+  "core_checks": 454,
+  "desktop_review": [
+    "upper-left Files/View",
+    "vertical bottom-up seek",
+    "selected focus",
+    "soft collapsed boundary"
+  ],
+  "timing_note": "Performance measured without frame PNG export; mask diagnostic separate.",
+  "solar_size_assumption": "complete planet carriers including assigned rings",
+  "asymmetric_three_planet_slots": [
+    0,
+    0.556640625,
+    0.7783203125
+  ]
+}
